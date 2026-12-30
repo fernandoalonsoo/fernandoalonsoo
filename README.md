@@ -2,6 +2,8 @@
 
 ## Hi, I'm Fernando 👋
 
+<img src="compass.webp" width="120" align="right" alt="A silver compass whose needle swings and settles on north" />
+
 **Pentester @ hiberus · OSCP candidate · MSc in Cybersecurity (UC3M) · Software Engineer (URJC)**
 
 I'm a software engineer turned offensive security professional. I like thinking like the attacker rather than following a checklist, and my development background helps me understand what's behind the systems I try to break.
