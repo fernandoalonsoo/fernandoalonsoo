@@ -1,4 +1,4 @@
-<img src="header.jpg" width="100%" alt="Monke, a hooded gorilla wearing headphones, working on a laptop on a rooftop at night" />
+<img src="header.svg" width="100%" alt="Monke, a hooded gorilla wearing headphones, hacking on a rooftop at night" />
 
 ## Hi, I'm Fernando 👋
 
