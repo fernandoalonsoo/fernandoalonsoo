@@ -1,6 +1,8 @@
+<img src="header.jpg" width="100%" alt="Monke, a hooded gorilla wearing headphones, working on a laptop on a rooftop at night" />
+
 ## Hi, I'm Fernando 👋
 
-**Pentester @ hiberus · MSc in Cybersecurity (UC3M) · Software Engineer (URJC)**
+**Pentester @ hiberus · OSCP candidate · MSc in Cybersecurity (UC3M) · Software Engineer (URJC)**
 
 I'm a software engineer turned offensive security professional. I like thinking like the attacker rather than following a checklist, and my development background helps me understand what's behind the systems I try to break.
 
